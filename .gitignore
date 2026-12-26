@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# Local OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Separate desktop assistant (not part of SmartSolar Render web deploy)
+ScreenAI/
